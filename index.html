@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Drill 1</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        </head>
+        <style>
+            body {
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', sans-serif;
+                margin: 20px;
+                background-color: #f6bfd3;
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+            }
+        .container1 {
+                background-color: #f2cedd;
+                padding: 15px;
+                border-radius: 9px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                max-width: 600px;
+                max-height: 500px;
+                margin: auto;
+            }
+        .container2 {
+                background-color: #f2cedd;
+                padding: 15px;
+                border-radius: 8px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                max-width: 600px;
+                margin: 20px auto;
+            }
+        </style>
+
+        <body style="text-align: center;">
+            <div class="container1">
+                <h1>Simple Average Finder</h1>
+            </div>
+        
+            <div class="container2">
+                <h3>Enter two numbers to find their average:</h3>
+                <h4>First Number:</h4>
+                <input id="input1" type="number" placeholder="Enter a number"/><br><br> <!--for the first number and to ensure only numbers are entered-->
+                <h4>Second Number:</h4>
+                <input id="input2" type="number" placeholder="Enter another number"/><br><br> <!--for the second number and to ensure only numbers are entered-->
+        
+                <button py-click="adding_number">Compute Average</button><br><br>
+                <div id="result"></div>
+                <div id="status"></div>
+            </div>
+        
+            <py-script src="main.py"></py-script>
+        </body>
+        </html>
